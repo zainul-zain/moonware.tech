@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CV Moonware Global Technology</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="color.css">
+</head>
+<body class="bg-white text-gray-800 overflow-x-hidden">
+
+<!-- ===== NAVBAR ===== -->
+<nav class="sticky top-0 z-50 bg-white shadow-md">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <!-- Logo -->
+    <a href="#home" class="flex items-center gap-2">
+      <div class="w-9 h-9 bg-blue-900 rounded-lg flex items-center justify-center">
+        <img src="../image/img.jpeg" alt="" srcset="">
+      </div>
+      <span class="text-xl font-800 font-bold text-blue-900 tracking-tight">Moon<span class="text-blue-500">ware</span></span>
+    </a>
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-700">
+      <li><a href="#home"      class="nav-link hover:text-blue-900 transition duration-300">Home</a></li>
+      <li><a href="#about"     class="nav-link hover:text-blue-900 transition duration-300">About</a></li>
+      <li><a href="#services"  class="nav-link hover:text-blue-900 transition duration-300">Services</a></li>
+      <li><a href="#portfolio" class="nav-link hover:text-blue-900 transition duration-300">Portfolio</a></li>
+      <li><a href="#team"      class="nav-link hover:text-blue-900 transition duration-300">Team</a></li>
+      <li><a href="#contact"   class="nav-link hover:text-blue-900 transition duration-300">Contact</a></li>
+    </ul>
+    <!-- CTA -->
+    <a href="#contact" class="hidden md:inline-flex items-center gap-2 bg-blue-900 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-lg hover:brightness-110 hover:scale-105 transition duration-300">
+      <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.97-4.03 9-9 9a9.01 9.01 0 01-4.36-1.12L3 21l1.12-4.64A9 9 0 1121 12z"/></svg>
+      Konsultasi Gratis
+    </a>
+    <!-- Hamburger -->
+    <button id="menuBtn" class="md:hidden text-blue-900 focus:outline-none">
+      <svg id="menuIcon" class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-100 px-6 pb-4">
+    <ul class="flex flex-col gap-3 pt-3 text-sm font-medium text-gray-700">
+      <li><a href="#home"      onclick="closeMobile()" class="block py-1 hover:text-blue-900 transition duration-300">Home</a></li>
+      <li><a href="#about"     onclick="closeMobile()" class="block py-1 hover:text-blue-900 transition duration-300">About</a></li>
+      <li><a href="#services"  onclick="closeMobile()" class="block py-1 hover:text-blue-900 transition duration-300">Services</a></li>
+      <li><a href="#portfolio" onclick="closeMobile()" class="block py-1 hover:text-blue-900 transition duration-300">Portfolio</a></li>
+      <li><a href="#team"      onclick="closeMobile()" class="block py-1 hover:text-blue-900 transition duration-300">Team</a></li>
+      <li><a href="#contact"   onclick="closeMobile()" class="block py-1 hover:text-blue-900 transition duration-300">Contact</a></li>
+      <li><a href="#contact"   onclick="closeMobile()" class="inline-block mt-1 bg-blue-900 text-white px-5 py-2 rounded-xl hover:brightness-110 transition duration-300">Konsultasi Gratis</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="home" class="hero-gradient py-20 min-h-screen flex items-center">
+  <div class="max-w-7xl mx-auto px-6 w-full">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <!-- Text -->
+      <div class="fade-in">
+        <span class="inline-block bg-blue-500/20 text-blue-200 text-xs font-semibold px-4 py-1.5 rounded-full mb-4 tracking-wide uppercase">Software House Terpercaya</span>
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+          Solusi Teknologi Digital untuk <span class="text-blue-300">Bisnis Masa Depan</span>
+        </h1>
+        <p class="text-blue-100 text-lg mb-8 leading-relaxed max-w-lg">
+          Kami hadir sebagai mitra teknologi terpercaya Anda — membangun sistem digital yang cepat, andal, dan siap bersaing di era global.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#contact" class="inline-flex items-center gap-2 bg-white text-blue-900 font-semibold px-7 py-3.5 rounded-xl shadow-xl hover:brightness-110 hover:scale-105 transition duration-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.97-4.03 9-9 9a9.01 9.01 0 01-4.36-1.12L3 21l1.12-4.64A9 9 0 1121 12z"/></svg>
+            Konsultasi Gratis
+          </a>
+          <a href="#portfolio" class="inline-flex items-center gap-2 border-2 border-white text-white font-semibold px-7 py-3.5 rounded-xl hover:bg-white hover:text-blue-900 hover:scale-105 transition duration-300">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4-4 4 4 4-8 4 4"/></svg>
+            Lihat Portofolio
+          </a>
+        </div>
+        <!-- Stats -->
+        <div class="flex gap-8 mt-10">
+          <div>
+            <p class="text-3xl font-bold text-white">50+</p>
+            <p class="text-blue-200 text-sm">Project Selesai</p>
+          </div>
+          <div class="border-l border-blue-400 pl-8">
+            <p class="text-3xl font-bold text-white">30+</p>
+            <p class="text-blue-200 text-sm">Klien Puas</p>
+          </div>
+          <div class="border-l border-blue-400 pl-8">
+            <p class="text-3xl font-bold text-white">3+</p>
+            <p class="text-blue-200 text-sm">Tahun Pengalaman</p>
+          </div>
+        </div>
+      </div>
+      <!-- Illustration -->
+      <div class="flex justify-center">
+        <div class="float-anim relative w-80 h-80 md:w-96 md:h-96">
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-2xl">
+            <!-- Monitor -->
+            <rect x="60" y="60" width="280" height="200" rx="16" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+            <rect x="75" y="75" width="250" height="170" rx="10" fill="rgba(255,255,255,0.08)"/>
+            <!-- Code lines -->
+            <rect x="95" y="100" width="80" height="8" rx="4" fill="#60a5fa" opacity="0.8"/>
+            <rect x="95" y="118" width="130" height="6" rx="3" fill="rgba(255,255,255,0.4)"/>
+            <rect x="95" y="132" width="100" height="6" rx="3" fill="rgba(255,255,255,0.3)"/>
+            <rect x="115" y="146" width="90" height="6" rx="3" fill="#93c5fd" opacity="0.7"/>
+            <rect x="115" y="160" width="70" height="6" rx="3" fill="rgba(255,255,255,0.3)"/>
+            <rect x="95" y="174" width="110" height="6" rx="3" fill="rgba(255,255,255,0.4)"/>
+            <rect x="95" y="188" width="60" height="6" rx="3" fill="#60a5fa" opacity="0.6"/>
+            <rect x="95" y="202" width="140" height="6" rx="3" fill="rgba(255,255,255,0.2)"/>
+            <!-- Stand -->
+            <rect x="180" y="260" width="40" height="30" rx="4" fill="rgba(255,255,255,0.15)"/>
+            <rect x="150" y="285" width="100" height="12" rx="6" fill="rgba(255,255,255,0.2)"/>
+            <!-- Floating badges -->
+            <rect x="290" y="70" width="80" height="34" rx="10" fill="#1d4ed8" opacity="0.9"/>
+            <text x="330" y="92" text-anchor="middle" fill="white" font-size="10" font-family="Poppins" font-weight="600">React.js</text>
+            <rect x="20" y="150" width="80" height="34" rx="10" fill="#1d4ed8" opacity="0.9"/>
+            <text x="60" y="172" text-anchor="middle" fill="white" font-size="10" font-family="Poppins" font-weight="600">Laravel</text>
+            <rect x="300" y="230" width="80" height="34" rx="10" fill="#1d4ed8" opacity="0.9"/>
+            <text x="340" y="252" text-anchor="middle" fill="white" font-size="10" font-family="Poppins" font-weight="600">Flutter</text>
+            <!-- Dots decoration -->
+            <circle cx="340" cy="130" r="5" fill="#93c5fd" opacity="0.6"/>
+            <circle cx="355" cy="150" r="3" fill="#93c5fd" opacity="0.4"/>
+            <circle cx="330" cy="160" r="4" fill="#60a5fa" opacity="0.5"/>
+            <circle cx="50" cy="230" r="6" fill="#93c5fd" opacity="0.5"/>
+            <circle cx="65" cy="250" r="4" fill="#60a5fa" opacity="0.4"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <span class="text-blue-500 font-semibold text-sm uppercase tracking-widest">Siapa Kami</span>
+      <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mt-2 mb-4">Tentang CV Moonware Global Technology</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto text-base leading-relaxed">
+        CV Moonware Global Technology adalah software house profesional yang berfokus pada pengembangan solusi digital inovatif. Kami berkomitmen menghadirkan teknologi terbaik untuk mendorong pertumbuhan bisnis klien di era transformasi digital.
+      </p>
+    </div>
+    <!-- Features Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-xl shadow-lg p-7 text-center card-hover cursor-default">
+        <div class="w-14 h-14 bg-blue-50 rounded-full flex items-center justify-center mx-auto mb-4">
+          <svg class="w-7 h-7 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <h3 class="font-bold text-blue-900 text-lg mb-2">Fast Development</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">Proses pengembangan cepat dan efisien tanpa mengorbankan kualitas produk.</p>
+      </div>
+      <!-- Card 2 -->
+      <div class="bg-white rounded-xl shadow-lg p-7 text-center card-hover cursor-default">
+        <div class="w-14 h-14 bg-blue-50 rounded-full flex items-center justify-center mx-auto mb-4">
+          <svg class="w-7 h-7 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+        </div>
+        <h3 class="font-bold text-blue-900 text-lg mb-2">Clean Code</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">Kode bersih, terstruktur, dan mudah di-maintain untuk jangka panjang.</p>
+      </div>
+      <!-- Card 3 -->
+      <div class="bg-white rounded-xl shadow-lg p-7 text-center card-hover cursor-default">
+        <div class="w-14 h-14 bg-blue-50 rounded-full flex items-center justify-center mx-auto mb-4">
+          <svg class="w-7 h-7 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"/></svg>
+        </div>
+        <h3 class="font-bold text-blue-900 text-lg mb-2">Scalable System</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">Arsitektur sistem yang mampu berkembang seiring pertumbuhan bisnis Anda.</p>
+      </div>
+      <!-- Card 4 -->
+      <div class="bg-white rounded-xl shadow-lg p-7 text-center card-hover cursor-default">
+        <div class="w-14 h-14 bg-blue-50 rounded-full flex items-center justify-center mx-auto mb-4">
+          <svg class="w-7 h-7 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192L5.636 18.364M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+        </div>
+        <h3 class="font-bold text-blue-900 text-lg mb-2">Support & Maintenance</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">Dukungan teknis penuh dan pemeliharaan sistem setelah project selesai.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <span class="text-blue-500 font-semibold text-sm uppercase tracking-widest">Apa yang Kami Tawarkan</span>
+      <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mt-2 mb-4">Layanan Kami</h2>
+      <p class="text-gray-600 max-w-xl mx-auto text-base">Kami menyediakan berbagai layanan teknologi digital untuk kebutuhan bisnis Anda dari hulu ke hilir.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+      <!-- Service cards -->
+      <div class="bg-white rounded-xl shadow-lg p-7 card-hover border border-gray-100 cursor-default group">
+        <div class="w-12 h-12 bg-blue-900 rounded-xl flex items-center justify-center mb-5 group-hover:bg-blue-600 transition duration-300">
+          <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        </div>
+        <h3 class="font-bold text-blue-900 text-xl mb-2">Web Development</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">Membangun website modern, responsif, dan berkinerja tinggi menggunakan teknologi terkini seperti React, Laravel, dan Next.js.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-7 card-hover border border-gray-100 cursor-default group">
+        <div class="w-12 h-12 bg-blue-900 rounded-xl flex items-center justify-center mb-5 group-hover:bg-blue-600 transition duration-300">
+          <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+        </div>
+        <h3 class="font-bold text-blue-900 text-xl mb-2">Mobile App Development</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">Pengembangan aplikasi mobile Android & iOS yang intuitif dan performatif menggunakan Flutter dan React Native.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-7 card-hover border border-gray-100 cursor-default group">
+        <div class="w-12 h-12 bg-blue-900 rounded-xl flex items-center justify-center mb-5 group-hover:bg-blue-600 transition duration-300">
+          <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+        </div>
+        <h3 class="font-bold text-blue-900 text-xl mb-2">Sistem Informasi</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">Pengembangan sistem informasi manajemen (SIM), ERP, dan sistem internal perusahaan yang terintegrasi.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-7 card-hover border border-gray-100 cursor-default group">
+        <div class="w-12 h-12 bg-blue-900 rounded-xl flex items-center justify-center mb-5 group-hover:bg-blue-600 transition duration-300">
+          <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+        </div>
+        <h3 class="font-bold text-blue-900 text-xl mb-2">UI/UX Design</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">Desain antarmuka yang estetis, user-friendly, dan berorientasi konversi menggunakan prinsip desain modern.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-7 card-hover border border-gray-100 cursor-default group">
+        <div class="w-12 h-12 bg-blue-900 rounded-xl flex items-center justify-center mb-5 group-hover:bg-blue-600 transition duration-300">
+          <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/></svg>
+        </div>
+        <h3 class="font-bold text-blue-900 text-xl mb-2">Custom Software</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">Solusi perangkat lunak yang dirancang khusus sesuai kebutuhan dan alur bisnis unik perusahaan Anda.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-7 card-hover border border-gray-100 cursor-default group">
+        <div class="w-12 h-12 bg-blue-900 rounded-xl flex items-center justify-center mb-5 group-hover:bg-blue-600 transition duration-300">
+          <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </div>
+        <h3 class="font-bold text-blue-900 text-xl mb-2">Maintenance & Support</h3>
+        <p class="text-gray-600 text-sm leading-relaxed">Layanan pemeliharaan sistem berkala, update keamanan, dan dukungan teknis 24/7 pasca-deployment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PORTFOLIO ===== -->
+<section id="portfolio" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <span class="text-blue-500 font-semibold text-sm uppercase tracking-widest">Hasil Karya Kami</span>
+      <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mt-2 mb-4">Portfolio</h2>
+      <p class="text-gray-600 max-w-xl mx-auto text-base">Beberapa project unggulan yang telah kami kerjakan untuk klien dari berbagai industri.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Portfolio Item -->
+      <div class="relative rounded-xl overflow-hidden shadow-lg overlay-parent cursor-pointer group">
+        <div class="w-full h-56 bg-gradient-to-br from-blue-800 to-blue-500 flex items-center justify-center transition duration-300 group-hover:scale-105">
+          <svg class="w-16 h-16 text-white opacity-30" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        </div>
+        <div class="overlay-child absolute inset-0 bg-blue-900/80 flex flex-col items-center justify-center opacity-0 p-6">
+          <span class="text-white font-bold text-xl text-center mb-2">E-Commerce Platform</span>
+          <span class="text-blue-200 text-sm text-center">Web Development · React.js · Laravel</span>
+        </div>
+      </div>
+      <div class="relative rounded-xl overflow-hidden shadow-lg overlay-parent cursor-pointer group">
+        <div class="w-full h-56 bg-gradient-to-br from-blue-600 to-cyan-400 flex items-center justify-center transition duration-300 group-hover:scale-105">
+          <svg class="w-16 h-16 text-white opacity-30" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+        </div>
+        <div class="overlay-child absolute inset-0 bg-blue-900/80 flex flex-col items-center justify-center opacity-0 p-6">
+          <span class="text-white font-bold text-xl text-center mb-2">Fintech Mobile App</span>
+          <span class="text-blue-200 text-sm text-center">Mobile App · Flutter · Node.js</span>
+        </div>
+      </div>
+      <div class="relative rounded-xl overflow-hidden shadow-lg overlay-parent cursor-pointer group">
+        <div class="w-full h-56 bg-gradient-to-br from-indigo-700 to-blue-400 flex items-center justify-center transition duration-300 group-hover:scale-105">
+          <svg class="w-16 h-16 text-white opacity-30" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+        </div>
+        <div class="overlay-child absolute inset-0 bg-blue-900/80 flex flex-col items-center justify-center opacity-0 p-6">
+          <span class="text-white font-bold text-xl text-center mb-2">Sistem Manajemen Sekolah</span>
+          <span class="text-blue-200 text-sm text-center">Sistem Informasi · Laravel · MySQL</span>
+        </div>
+      </div>
+      <div class="relative rounded-xl overflow-hidden shadow-lg overlay-parent cursor-pointer group">
+        <div class="w-full h-56 bg-gradient-to-br from-blue-500 to-sky-300 flex items-center justify-center transition duration-300 group-hover:scale-105">
+          <svg class="w-16 h-16 text-white opacity-30" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        </div>
+        <div class="overlay-child absolute inset-0 bg-blue-900/80 flex flex-col items-center justify-center opacity-0 p-6">
+          <span class="text-white font-bold text-xl text-center mb-2">Dashboard Analytics</span>
+          <span class="text-blue-200 text-sm text-center">Custom Software · React.js · Python</span>
+        </div>
+      </div>
+      <div class="relative rounded-xl overflow-hidden shadow-lg overlay-parent cursor-pointer group">
+        <div class="w-full h-56 bg-gradient-to-br from-blue-900 to-blue-600 flex items-center justify-center transition duration-300 group-hover:scale-105">
+          <svg class="w-16 h-16 text-white opacity-30" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+        </div>
+        <div class="overlay-child absolute inset-0 bg-blue-900/80 flex flex-col items-center justify-center opacity-0 p-6">
+          <span class="text-white font-bold text-xl text-center mb-2">Point of Sale (POS)</span>
+          <span class="text-blue-200 text-sm text-center">Custom Software · Vue.js · CodeIgniter</span>
+        </div>
+      </div>
+      <div class="relative rounded-xl overflow-hidden shadow-lg overlay-parent cursor-pointer group">
+        <div class="w-full h-56 bg-gradient-to-br from-cyan-600 to-blue-700 flex items-center justify-center transition duration-300 group-hover:scale-105">
+          <svg class="w-16 h-16 text-white opacity-30" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+        </div>
+        <div class="overlay-child absolute inset-0 bg-blue-900/80 flex flex-col items-center justify-center opacity-0 p-6">
+          <span class="text-white font-bold text-xl text-center mb-2">UI/UX Redesign App</span>
+          <span class="text-blue-200 text-sm text-center">UI/UX Design · Figma · Tailwind CSS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TEAM ===== -->
+<section id="team" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <span class="text-blue-500 font-semibold text-sm uppercase tracking-widest">Orang-Orang Hebat</span>
+      <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mt-2 mb-4">Tim Profesional Kami</h2>
+      <p class="text-gray-600 max-w-xl mx-auto text-base">Didukung oleh para profesional berpengalaman yang berdedikasi menghadirkan solusi teknologi terbaik.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-4xl mx-auto">
+      <!-- Member 1 -->
+      <div class="bg-white rounded-xl shadow-lg p-8 text-center card-hover border border-gray-100 cursor-default">
+        <div class="relative inline-block mb-5">
+          <div class="w-24 h-24 rounded-full bg-gradient-to-br from-blue-900 to-blue-400 flex items-center justify-center mx-auto shadow-lg">
+            <span class="text-white text-3xl font-bold">MZ</span>
+          </div>
+          <div class="absolute bottom-0 right-0 w-6 h-6 bg-green-400 rounded-full border-2 border-white"></div>
+        </div>
+        <h3 class="font-bold text-blue-900 text-xl mb-1">M. Zainullah</h3>
+        <span class="inline-block bg-blue-100 text-blue-700 text-xs font-semibold px-3 py-1 rounded-full mb-3">Owner</span>
+        <p class="text-gray-600 text-sm font-medium">Front End Developer</p>
+        <p class="text-gray-500 text-xs mt-2 leading-relaxed">Berpengalaman dalam membangun antarmuka yang estetis, responsif, dan performatif.</p>
+        <div class="flex justify-center gap-3 mt-4">
+          <span class="bg-blue-50 text-blue-600 text-xs px-2 py-1 rounded-lg">React.js</span>
+          <span class="bg-blue-50 text-blue-600 text-xs px-2 py-1 rounded-lg">Tailwind</span>
+          <span class="bg-blue-50 text-blue-600 text-xs px-2 py-1 rounded-lg">Vue.js</span>
+        </div>
+      </div>
+      <!-- Member 2 -->
+      <div class="bg-white rounded-xl shadow-lg p-8 text-center card-hover border border-gray-100 cursor-default">
+        <div class="relative inline-block mb-5">
+          <div class="w-24 h-24 rounded-full bg-gradient-to-br from-indigo-700 to-blue-500 flex items-center justify-center mx-auto shadow-lg">
+            <span class="text-white text-3xl font-bold">MS</span>
+          </div>
+          <div class="absolute bottom-0 right-0 w-6 h-6 bg-green-400 rounded-full border-2 border-white"></div>
+        </div>
+        <h3 class="font-bold text-blue-900 text-xl mb-1">Muhammad Sapuan</h3>
+        <span class="inline-block bg-blue-100 text-blue-700 text-xs font-semibold px-3 py-1 rounded-full mb-3">Leader Team</span>
+        <p class="text-gray-600 text-sm font-medium">Fullstack Developer</p>
+        <p class="text-gray-500 text-xs mt-2 leading-relaxed">Ahli dalam pengembangan end-to-end, memimpin tim dan memastikan kualitas delivery project.</p>
+        <div class="flex justify-center gap-3 mt-4">
+          <span class="bg-blue-50 text-blue-600 text-xs px-2 py-1 rounded-lg">Laravel</span>
+          <span class="bg-blue-50 text-blue-600 text-xs px-2 py-1 rounded-lg">Node.js</span>
+          <span class="bg-blue-50 text-blue-600 text-xs px-2 py-1 rounded-lg">Next.js</span>
+        </div>
+      </div>
+      <!-- Member 3 -->
+      <div class="bg-white rounded-xl shadow-lg p-8 text-center card-hover border border-gray-100 cursor-default">
+        <div class="relative inline-block mb-5">
+          <div class="w-24 h-24 rounded-full bg-gradient-to-br from-blue-600 to-cyan-400 flex items-center justify-center mx-auto shadow-lg">
+            <span class="text-white text-3xl font-bold">MD</span>
+          </div>
+          <div class="absolute bottom-0 right-0 w-6 h-6 bg-green-400 rounded-full border-2 border-white"></div>
+        </div>
+        <h3 class="font-bold text-blue-900 text-xl mb-1">Muhammad Dimas</h3>
+        <span class="inline-block bg-blue-100 text-blue-700 text-xs font-semibold px-3 py-1 rounded-full mb-3">Leader Team</span>
+        <p class="text-gray-600 text-sm font-medium">Back End Developer</p>
+        <p class="text-gray-500 text-xs mt-2 leading-relaxed">Spesialis arsitektur backend, database, dan API yang handal serta aman.</p>
+        <div class="flex justify-center gap-3 mt-4">
+          <span class="bg-blue-50 text-blue-600 text-xs px-2 py-1 rounded-lg">Python</span>
+          <span class="bg-blue-50 text-blue-600 text-xs px-2 py-1 rounded-lg">MySQL</span>
+          <span class="bg-blue-50 text-blue-600 text-xs px-2 py-1 rounded-lg">Docker</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="py-20 bg-blue-900">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-5 leading-tight">Siap Mengembangkan Bisnis Anda ke Level Selanjutnya?</h2>
+      <p class="text-blue-200 text-lg mb-10 leading-relaxed">Konsultasikan kebutuhan digital Anda bersama kami sekarang. Gratis, tanpa syarat.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#contact" class="inline-flex items-center gap-2 bg-white text-blue-900 font-bold px-8 py-4 rounded-xl shadow-xl hover:scale-105 hover:brightness-105 transition duration-300 text-lg">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.97-4.03 9-9 9a9.01 9.01 0 01-4.36-1.12L3 21l1.12-4.64A9 9 0 1121 12z"/></svg>
+          Mulai Konsultasi
+        </a>
+        <a href="#services" class="inline-flex items-center gap-2 border-2 border-white text-white font-bold px-8 py-4 rounded-xl hover:bg-white hover:text-blue-900 hover:scale-105 transition duration-300 text-lg">
+          Lihat Layanan
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <span class="text-blue-500 font-semibold text-sm uppercase tracking-widest">Hubungi Kami</span>
+      <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mt-2 mb-4">Kontak</h2>
+      <p class="text-gray-600 max-w-xl mx-auto">Kami siap membantu. Kirimkan pesan atau hubungi kami langsung melalui channel berikut.</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-10 max-w-4xl mx-auto">
+      <!-- Contact Info -->
+      <div class="flex flex-col gap-5">
+        <div class="bg-white rounded-xl shadow-lg p-6 flex items-center gap-4 card-hover cursor-default">
+          <div class="w-12 h-12 bg-blue-900 rounded-xl flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <div>
+            <p class="text-xs text-gray-500 font-medium uppercase tracking-wide">Email</p>
+            <p class="text-blue-900 font-semibold">moonwareglobaltechnology@gmail.com</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-6 flex items-center gap-4 card-hover cursor-default">
+          <div class="w-12 h-12 bg-green-500 rounded-xl flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.522 5.843L0 24l6.31-1.498A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-4.994-1.368l-.358-.213-3.716.882.938-3.621-.233-.374A9.774 9.774 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+          </div>
+          <div>
+            <p class="text-xs text-gray-500 font-medium uppercase tracking-wide">WhatsApp</p>
+            <p class="text-blue-900 font-semibold">+62 813-5884-2892</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-6 flex items-center gap-4 card-hover cursor-default">
+          <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <div>
+            <p class="text-xs text-gray-500 font-medium uppercase tracking-wide">Alamat</p>
+            <p class="text-blue-900 font-semibold">Jl. Raya Rembang II, Kec. Rembang, Kab. Pasuruan</p>
+          </div>
+        </div>
+      </div>
+      <!-- Contact Form -->
+      <div class="bg-white rounded-xl shadow-lg p-8">
+        <h3 class="font-bold text-blue-900 text-xl mb-5">Kirim Pesan</h3>
+        <div class="flex flex-col gap-4">
+          <input type="text" placeholder="Nama Lengkap" class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-transparent transition duration-300 text-gray-700 placeholder-gray-400"/>
+          <input type="email" placeholder="Alamat Email" class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-transparent transition duration-300 text-gray-700 placeholder-gray-400"/>
+          <input type="text" placeholder="Subjek" class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-transparent transition duration-300 text-gray-700 placeholder-gray-400"/>
+          <textarea rows="4" placeholder="Ceritakan kebutuhan proyek Anda..." class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-transparent transition duration-300 text-gray-700 placeholder-gray-400 resize-none"></textarea>
+          <button class="w-full bg-blue-900 text-white font-semibold py-3.5 rounded-xl hover:brightness-110 hover:scale-105 transition duration-300 shadow-lg">
+            Kirim Pesan →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="contact-footer" class="bg-blue-950 py-12">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
+      <!-- Brand -->
+      <div>
+        <div class="flex items-center gap-2 mb-4">
+          <div class="w-9 h-9 bg-blue-500 rounded-lg flex items-center justify-center">
+            <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3C7 3 3 7 3 12s4 9 9 9 9-4 9-9-4-9-9-9z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3 3"/>
+            </svg>
+          </div>
+          <span class="text-xl font-bold text-white">Moon<span class="text-blue-400">ware</span></span>
+        </div>
+        <p class="text-blue-200 text-sm leading-relaxed">CV Moonware Global Technology — Mitra teknologi digital terpercaya untuk bisnis masa depan Anda.</p>
+      </div>
+      <!-- Links -->
+      <div>
+        <h4 class="text-white font-semibold mb-4">Navigasi</h4>
+        <ul class="flex flex-col gap-2 text-blue-200 text-sm">
+          <li><a href="#home"      class="hover:text-white transition duration-300">→ Home</a></li>
+          <li><a href="#about"     class="hover:text-white transition duration-300">→ About</a></li>
+          <li><a href="#services"  class="hover:text-white transition duration-300">→ Services</a></li>
+          <li><a href="#portfolio" class="hover:text-white transition duration-300">→ Portfolio</a></li>
+          <li><a href="#team"      class="hover:text-white transition duration-300">→ Team</a></li>
+        </ul>
+      </div>
+      <!-- Contact -->
+      <div>
+        <h4 class="text-white font-semibold mb-4">Kontak</h4>
+        <ul class="flex flex-col gap-3 text-blue-200 text-sm">
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            moonwareglobaltechnology@gmail.com
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            +62 813-5884-2892 (WhatsApp)
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Indonesia
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-blue-800 pt-6 text-center">
+      <p class="text-blue-300 text-sm">© 2026 CV Moonware Global Technology. All Rights Reserved. Built with ❤️ for the future.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
